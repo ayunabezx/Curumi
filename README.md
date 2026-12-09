@@ -25,8 +25,8 @@ Instead of quantizing weights on a flat Euclidean grid ("uniform circle") or tru
 ## Installation
 
 ```bash
-git clone https://github.com/<your-org>/curumi.git
-cd curumi
+git clone https://github.com/ayunabezx/Curumi.git
+cd Curumi
 pip install -e .
 ```
 
